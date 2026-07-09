@@ -1,2 +1,8 @@
 Hello My name is nishit patel.
 This is second line added.
+
+quicksort(){
+ //Logic for quick sort
+}
+
+
